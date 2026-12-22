@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.tmp/
+*.keypair.json
+keypair*.json
+credentials*
+.env
