@@ -1,7 +1,8 @@
 # Gecko Gamma Desk — 10-coin liquid basket, 70% gross, profit-locked, MPPM γ=10
 
 [![make.fun bounty](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/c/predicted-crypto-race-02)
-[![rank](https://make.fun/badge/predicted-crypto-race-02/Sidik9991/makefun-predicted-crypto-race-02/rank.svg)](https://make.fun/c/predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/Sidik9991/makefun-predicted-crypto-race-02/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/Sidik9991/makefun-predicted-crypto-race-02/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Entry for the [make.fun](https://make.fun) bounty
