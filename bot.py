@@ -44,7 +44,8 @@ def api(method: str, path: str, payload: dict | None = None) -> dict:
         method=method,
         data=json.dumps(payload).encode() if payload is not None else None,
         headers={"Authorization": f"Bearer {os.environ['CT_API_KEY']}",
-                 "Content-Type": "application/json"},
+                 "Content-Type": "application/json",
+                 "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"},
     )
     with urllib.request.urlopen(req, timeout=30) as resp:
         return json.loads(resp.read().decode() or "{}")
